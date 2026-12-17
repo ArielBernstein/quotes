@@ -21,5 +21,5 @@ def convert(amount: float, source: str, target: str) -> float:
     if source == HOME:
         return round(amount * RATES[target], 2)
     if target == HOME:
-        return round(amount / RATES[source], 2)
+        return round(amount * RATES[source], 2)
     return round(amount * RATES[source] / RATES[target], 2)
